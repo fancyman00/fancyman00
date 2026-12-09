@@ -67,6 +67,18 @@ Leading backend development and architecture for a production multi-service plat
   />
 </p>
 
+### 🎓 [TOEFLRun](https://toeflrun.com) — TOEFL exam simulator
+
+Students can practice individual sections or take a full mock exam. Tutors can organize classes and assign practice tasks.
+
+### 📝 [IELTS Dash](https://ieltsdash.com) — IELTS preparation
+
+An online practice platform for learners preparing for the IELTS exam.
+
+### 🎮 [CS2PROMO](https://cs2promo.ru) — Counter-Strike 2 promo code directory
+
+A catalog of promo codes and bonus offers organized by CS2 platform.
+
 ### 🛰️ Space & embedded software
 
 
