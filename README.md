@@ -54,18 +54,10 @@ Leading backend development and architecture for a production multi-service plat
 - Created a Redis-backed DAG task engine that reduced report generation from **30s to 3–5s**
 - Introduced full observability and reduced incident detection time from hours to **~15 minutes**
 - Set up GitHub Actions, Docker Compose deployments, SSL termination and production operations
-<p align="center">
-  <img
-    src="https://github.com/user-attachments/assets/823c6bc3-b605-457c-899c-c971c0403cde"
-    alt="Sam-X dashboard"
-    width="49%"
-  />
-  <img
-    src="https://github.com/user-attachments/assets/5b396d23-fc7e-4180-b8ae-45c885dd6f86"
-    alt="Sam-X product analytics"
-    width="49%"
-  />
-</p>
+
+[![Sam-X home page showing the Wildberries automation tools](assets/screenshots/sam-x-home.jpg)](https://sam-x.ru/)
+
+[![Sam-X unit economics demo showing the profit per item](assets/screenshots/sam-x-economics.jpg)](https://sam-x.ru/#module-preview)
 
 ### 🎓 [TOEFLRun](https://toeflrun.com) — TOEFL exam simulator
 
