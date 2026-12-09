@@ -71,13 +71,19 @@ Leading backend development and architecture for a production multi-service plat
 
 Students can practice individual sections or take a full mock exam. Tutors can organize classes and assign practice tasks.
 
+[![TOEFLRun home page with exam sections and a sample score report](assets/screenshots/toeflrun.jpg)](https://toeflrun.com/)
+
 ### 📝 [IELTS Dash](https://ieltsdash.com) — IELTS preparation
 
 An online practice platform for learners preparing for the IELTS exam.
 
+[![IELTS Dash home page with practice sections and a sample band score](assets/screenshots/ieltsdash.jpg)](https://ieltsdash.com/)
+
 ### 🎮 [CS2PROMO](https://cs2promo.ru) — Counter-Strike 2 promo code directory
 
 A catalog of promo codes and bonus offers organized by CS2 platform.
+
+[![CS2PROMO directory of promo codes for CS2 platforms](assets/screenshots/cs2promo.jpg)](https://cs2promo.ru/promokody)
 
 ### 🛰️ Space & embedded software
 
