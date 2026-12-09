@@ -22,7 +22,7 @@ to telemetry software used in a real satellite mission.
 
 ```python
 aleksei = {
-    "role": "Middle Python Backend Developer",
+    "role": "Software Developer and Product Developer",
     "experience": "5+ years",
     "focus": ["distributed systems", "clean architecture", "high-load backends"],
     "currently_building": "Sam-X — analytics SaaS for Wildberries sellers",
