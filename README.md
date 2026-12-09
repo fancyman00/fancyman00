@@ -178,7 +178,7 @@ Currently looking for a strong engineering team where design decisions are discu
 
 **Open to remote backend / platform engineering opportunities**
 
-English B1 · Based in Voronezh, Russia · UTC+3
+B2 Toefl 4.5/6
 
 <sub>Пишу бэкенды, которые не страшно будить ночью. Иногда — буквально для космоса.</sub>
 
